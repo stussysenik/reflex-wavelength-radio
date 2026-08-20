@@ -1,0 +1,762 @@
+-
+.github
+3D-SMOKEY
+aesthetics
+agent-os
+Apache License 2.0
+agent-skills
+MIT License
+agentgallery
+agentskills
+Apache License 2.0
+ANE
+MIT License
+angular-chat-streaming-ui
+animation
+animator
+Other
+anima_forge
+anki
+Other
+anki-zero-to-hero
+Apollo-11
+Other
+apple-djing
+appwrite
+BSD 3-Clause \
+arcadedb
+Apache License 2.0
+artist-os
+attendu-showreel
+auction-template
+auction-the-game
+audion
+Apache License 2.0
+autoresearch
+babashka
+Eclipse Public License 1.0
+background-agents
+MIT License
+backlane
+badger
+Apache License 2.0
+baml
+Apache License 2.0
+base
+MIT License
+base-ui
+MIT License
+bboy-analytics
+bboy-filter
+bezryze.cz
+biome
+Apache License 2.0
+bitchat
+The Unlicense
+BlackSheep
+MIT License
+blender
+Other
+blender-zig
+boneyard
+MIT License
+books
+BQN
+ISC License
+bread-and-butter
+breakdex
+breakdex-expo
+breakdex-flutter
+ISC License
+breaking-computer-vision
+breaking-flashcards
+breaking-lab
+bridgetown
+MIT License
+browser-use
+MIT License
+bubbletea
+MIT License
+bulma
+MIT License
+Cap
+Other
+Capstone
+carbon-components-svelte
+Apache License 2.0
+cargo-layout-gallery
+casowary-zig
+cavalry-mcp
+cef
+Other
+chalk
+MIT License
+chrome-extensions-samples
+Apache License 2.0
+chrono-type
+Chuck-Norris
+clara-rules
+Apache License 2.0
+claude-code
+claude-quota-ledger
+claude-scientific-skills
+MIT License
+claw-code
+clcollider-playground
+clean-writer
+clean-writer-ruby-version
+clean-writer-tui
+cleo-3d-clone
+MIT License
+ClojureDart
+closure-compiler
+Apache License 2.0
+clsx
+MIT License
+cmux
+GNU Affero General Public License v3.0
+coalton
+MIT License
+coda
+codex
+Apache License 2.0
+common-lisp-breaking-research
+common-lisp-dsa-algorithms
+common-lisp-koan
+MIT License
+common-lisp-portfolio-forever
+conways-game-of-life
+cookbook
+Apache License 2.0
+copy-paste-iphone
+core
+MIT License
+cosmic-text
+Apache License 2.0
+couchdb
+Apache License 2.0
+Counter
+cpp-playground
+creative-block
+creative-t-shirts
+creative-writing
+csound
+GNU Lesser General Public License v2.1
+cu-spring-2025-annotations
+cucumber-js
+MIT License
+cue
+Apache License 2.0
+curl
+Other
+cv-rust-playground
+cva
+Apache License 2.0
+cypress-playground
+dance-analysis-workbench
+dance-hit-audio-signature-matlab-playground
+dcal
+DearPyGui
+MIT License
+demoforge
+demucs
+MIT License
+deno
+MIT License
+design
+design-engineering
+design.md
+Apache License 2.0
+desktop-partition-resize-may-2026
+dhall-lang
+BSD 3-Clause \
+diagram-creator
+diamondz-to-hear
+DietPi
+GNU General Public License v2.0
+differential-equations-from-zero
+DJ-tools
+dom-distiller
+Other
+dont-hold-back
+doublexposure
+draft-js
+MIT License
+dumpling-not-dumpling
+dvd
+e-nable
+MIT License
+edn
+effect
+MIT License
+electric
+electron
+MIT License
+elegant-hack-simple-solution
+elementary
+MIT License
+eleventy
+MIT License
+elixir-playground
+elm-clean-writer
+elysia-playground
+embedding-atlas
+MIT License
+emotion
+MIT License
+encore
+Mozilla Public License 2.0
+eng-journal
+MIT License
+engineering
+expense-os
+expo
+MIT License
+export-tab-urls
+MIT License
+external-monitor-control-dashboard
+fabric.js
+MIT License
+factor
+BSD 2-Clause \
+fast-gif
+fastest-music
+faust
+Other
+fend-boilerplate
+ferret
+BSD 2-Clause \
+ferrocene
+Apache License 2.0
+feynman
+MIT License
+fff.nvim
+MIT License
+FFmpeg
+Other
+fiber
+MIT License
+filament
+Apache License 2.0
+financial-dashboard-plaid
+Flag-REST-API
+flatbuffers
+Apache License 2.0
+flight-path
+MIT License
+flipmakers
+flipmakers-comingback
+flow-storm-debugger
+The Unlicense
+fontdue
+Apache License 2.0
+forgit
+MIT License
+fortran-shader-web
+Fountain
+MIT License
+framekeep
+free-cad-toothbrush-idea
+FreeRTOS
+MIT License
+friendly-reminder
+fulala-food-configurator
+fulala-live-menu
+fulala-reel
+fulala.cz
+fullPage.js
+GNU General Public License v3.0
+Fullstack-Open-2021
+fzf
+MIT License
+gapid
+Apache License 2.0
+gemini-cli
+Apache License 2.0
+genanki
+MIT License
+GENIE.jl
+geo
+Other
+geom
+Apache License 2.0
+gh-audit
+gh-dash
+MIT License
+gh-repo-fzf
+MIT License
+ghidra
+Apache License 2.0
+ghidra-zig
+Apache License 2.0
+ghost-tracks
+ghostty
+MIT License
+ghosttype
+MIT License
+git
+Other
+git-fuzzy
+MIT License
+github-selfies
+MIT License
+glare
+MIT License
+gleam-clean-writer
+gluestack-ui
+glyph
+Glyphr-Studio-2
+goals
+google-motion-breakdance
+Google-Page
+gpuweb
+Other
+graffitti-rhino-unrealengine
+granian
+BSD 3-Clause \
+grasshopper-plugin
+gtoolkit
+MIT License
+gumroad
+MIT License
+hardcaml-playground
+MIT License
+haskell-playground
+hex-color-change
+hls.js
+Other
+holodeck
+MIT License
+HTML-boilerplate
+hugo-theme-codex
+MIT License
+hydra
+GNU Affero General Public License v3.0
+hype-commerce-swiss-tool
+ikea
+image-slider
+immutable-js
+MIT License
+impeccable
+Apache License 2.0
+incremental
+MIT License
+infinite-checklist
+InjectionIII
+MIT License
+ink
+MIT License
+instagram-evolution-mentions
+intro-react
+MIT License
+invoices
+MIT License
+io
+Other
+java-taffy
+jax-js
+MIT License
+JoltPhysics
+MIT License
+journal-capture-physical-form
+journaling-rhapsody
+juce-playground
+juggle-math
+julia-playground
+kami
+kimi-math-chat
+kimi-playground
+kit
+MIT License
+kleisli-forge
+kolektiv-showreel
+kolektiv-webpack
+Kolektiv-website
+konva
+Other
+kuma-ui
+MIT License
+Landing-Page--UDACITY
+langfuse
+Other
+lapack
+Other
+laravel-frank-ocean
+lazyvim-1st-principles
+lct-ciburial
+SIL Open Font License 1.1
+lean4
+Apache License 2.0
+learn-elixir
+learnings
+lem
+MIT License
+leva
+MIT License
+lfortran
+Other
+libgdx
+Apache License 2.0
+lighthouse
+Apache License 2.0
+linktree
+linux
+Other
+lisp-playground
+litehtml
+BSD 3-Clause \
+LLMs-from-scratch
+Other
+lua-breaking
+lua-playground
+lua-shaders
+lume
+MIT License
+lumen
+MIT License
+lyon
+Other
+lyrics-battle-pvp
+mach
+Other
+magic-trace
+MIT License
+malli
+Eclipse Public License 2.0
+manifold
+Apache License 2.0
+manim
+MIT License
+map-anything
+Apache License 2.0
+marimo-playground
+masonry-laravel
+math-chat
+math-explainer-redwood
+MIT License
+math-inference
+math_reader
+McCLIM
+Other
+mdx
+MIT License
+media-downloader
+memory-crashers
+Memory-Game
+mempalace
+MIT License
+mengxuanzou.com
+meta-rayban-playground
+metalslug
+Apache License 2.0
+Mike-Cherman-Puma
+millzzzz
+mirage
+ISC License
+mit-ocw-reels
+mlsc-studio-puzzle-game
+mlsc-website
+mlx
+MIT License
+mobx
+MIT License
+mocha
+MIT License
+MusicBrowser
+mxz
+mxzou.com
+mymind-clone-web
+nannou
+nim-playground
+nimpy
+MIT License
+notes-app
+nunjucks
+BSD 2-Clause \
+o3-mini-4D-tesseract
+obscura
+Apache License 2.0
+oh-my-codex
+olmo-core
+Apache License 2.0
+omnitone
+Apache License 2.0
+onlook
+onlook-clone
+open-props
+MIT License
+Open-Tabs
+openbios
+GNU General Public License v2.0
+openclaw-autoresearch
+MIT License
+opencode
+MIT License
+OpenColorIO
+BSD 3-Clause \
+OpenImageIO
+Apache License 2.0
+openmoonray
+Apache License 2.0
+openpilot
+MIT License
+OpenRCT2
+GNU General Public License v3.0
+openscad
+Other
+openscreen
+MIT License
+OpenShadingLanguage
+BSD 3-Clause \
+OpenSpec
+MIT License
+opentype.js
+MIT License
+OpenUSD
+Other
+openvdb
+Apache License 2.0
+options-visualizer
+origami
+Other
+original_performance_takehome
+orthographic-projections-zig
+owl
+MIT License
+own-net
+oxc
+MIT License
+package-footprint
+paip-lisp
+MIT License
+parley
+Apache License 2.0
+patrol
+Apache License 2.0
+penpot
+Mozilla Public License 2.0
+Perplexica
+perplexica-playground
+Personal-Blog-UDACITY
+pharo
+Other
+PharoJS
+MIT License
+phi-grid
+phoenix-fun
+phoenix-math-stream
+pi-agent-global
+pico
+MIT License
+pico-8-playground
+pixel-to-ascii-zig
+pixijs
+MIT License
+pizzicato
+MIT License
+playwright-playground
+plfm_radar
+Other
+pnpm
+MIT License
+pop
+Other
+Portfolio
+portfolio-forever
+portfolio-forever-sanity
+pretext
+MIT License
+project-4
+project-breaking-2025
+pulse
+purescript
+Other
+putter-playground
+pxl
+MIT License
+pydantic-ai-fast-loop-lab
+Pyramid
+MIT License
+pyro
+Apache License 2.0
+qmd
+Quake-III-Arena
+GNU General Public License v2.0
+quantel-paint
+quarto-cli
+Other
+quil
+Eclipse Public License 1.0
+Quote-App
+qwik
+MIT License
+radio-codec-wwwr
+ralph-application-os
+ramp-sheets-zig-elixir
+rapier
+Apache License 2.0
+raster-vs-math
+ratatui
+MIT License
+ratio-css
+react-cosmos
+MIT License
+react-native-reanimated
+MIT License
+readability
+Other
+real-time-audio-expo
+recap
+recursive-universe-playground
+redux-devtools
+MIT License
+redwood-mymind-clone-web
+redwood-rewrite-clean-writer
+MIT License
+redwood-shopify-e-commerce
+regl
+MIT License
+remix-store
+MIT License
+research-stack
+restaurant-kernel
+rete
+MIT License
+rhino
+rhino-mcp-nlpcli
+rive-ios
+MIT License
+rive-playground
+rive-wasm
+MIT License
+riverpod
+MIT License
+rockpaperscissors
+rr
+Other
+rrweb
+MIT License
+ruby-ipod-music-clone
+ruby-millionaire
+ruby-on-rails-3d-figurine-configurator-animation
+ruby-playground-a-bagel-shop
+rustler
+Apache License 2.0
+sbcl
+Other
+schema
+Other
+scittle
+Eclipse Public License 1.0
+ScoreKeeper
+sdf-playground
+Seaside
+MIT License
+sentrysearch
+MIT License
+sf-pi
+Apache License 2.0
+shader-lab
+shaders-holo-card
+MIT License
+shaka-player
+Apache License 2.0
+Shimmer
+Other
+Signal-iOS
+GNU Affero General Public License v3.0
+signals
+MIT License
+sinatra
+MIT License
+sioyek
+GNU General Public License v3.0
+skia-canvas
+MIT License
+skija
+Apache License 2.0
+song-research-tool
+MIT License
+sonic-pi
+Other
+SoundThread
+MIT License
+source-lens
+spacemacs
+GNU General Public License v3.0
+spatial-raster-engine
+Spector.js
+MIT License
+spinning-wheel-filter
+Spoon-Knife
+spotify-music-memorizer
+squint
+stageview
+startproject
+Stitch
+GNU General Public License v3.0
+stonks
+styled-components
+MIT License
+subscription-tracker
+supabase-dev
+supercollider
+GNU General Public License v3.0
+SwiftUI-Agent-Skill
+MIT License
+symphony
+Apache License 2.0
+symphony-hub
+sympy
+Other
+t-shirt-generator
+tachyons
+MIT License
+taffy
+Other
+taichi
+Apache License 2.0
+tailwind-merge
+MIT License
+tbntdima.com
+MIT License
+tennis-reserve
+tesseract.js
+Apache License 2.0
+the-algorithm
+GNU Affero General Public License v3.0
+thorvg
+MIT License
+three-zig-lab
+MIT License
+threlte
+MIT License
+threlte-ipod
+tinkerpop
+Apache License 2.0
+tldraw
+Other
+token-control-visualizer
+toolmotion
+MIT License
+trello-clone-swift-ui
+triplex
+try
+tscircuit
+MIT License
+tweakpane
+MIT License
+twine
+type-fest
+Creative Commons Zero v1.0 Universal
+type-gpu-playground
+typescript-playground
+udlbook
+Other
+ui
+MIT License
+uiua
+MIT License
+uix
+Eclipse Public License 2.0
+university-reading-list
